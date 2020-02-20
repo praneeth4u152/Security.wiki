@@ -70,3 +70,11 @@ Content-Security-Policy:    default-src 'self';
 
 	
 Configure  web server to return an appropriate Content-Security-Policy HTTP header so that XSS issues gets sanitizes
+
+Angular applications must follow the same security principles as regular web applications -
+1.     You should avoid direct use of the DOM APIs.
+2.     You should enable Content Security Policy (CSP) and configure your web server to return appropriate CSP HTTP headers.
+3.     You should Use the offline template compiler.
+4.     You should Use Server Side XSS protection.
+5.     You should Use DOM Sanitizer.
+6.     You should Preventing CSRF or XSRF attacks.
