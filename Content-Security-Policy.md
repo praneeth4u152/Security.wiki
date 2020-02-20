@@ -1,4 +1,5 @@
 https://www.sitepoint.com/improving-web-security-with-the-content-security-policy/
+https://www.code-sample.com/2017/11/angular-security-xss-csrf.html
 
 Content Security Policy is all about what are external resources to be trusted inorder to avoid XSS issue
 
