@@ -32,7 +32,7 @@ JwtAccessTokenConverter is used to convert encoded jwt token and oauth authentic
 
 
 @Override
-	public void configure(ClientDetailsServiceConfigurer configurer) throws Exception {
+	public void configure(ClientDetailsServiceConfigurer configurer) throws Exception 
 	
 @Override
 	public void configure(AuthorizationServerEndpointsConfigurer endpoints) {
