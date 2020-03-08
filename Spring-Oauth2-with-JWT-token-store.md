@@ -6,7 +6,7 @@ Client: Application like Angular
 Resource Server: API 
 Authorization Server: API - responsible for generation of tokens
 
-OAuth2 Grant Types:
+OAuth2 Grant Types:(Authorization Code,Password,Client credentials,Implicit)
 Following are the 4 different grant types defined by OAuth2
 Authorization Code: used with server-side Applications
 Implicit: used with Mobile Apps or Web Applications (applications that run on the user's device)
