@@ -35,7 +35,7 @@ JwtAccessTokenConverter is used to convert encoded jwt token and oauth authentic
 	public void configure(ClientDetailsServiceConfigurer configurer) throws Exception 
 	
 @Override
-	public void configure(AuthorizationServerEndpointsConfigurer endpoints) {
+	public void configure(AuthorizationServerEndpointsConfigurer endpoints) 
 	
 	
 Resource Server
@@ -46,7 +46,7 @@ Ths class overrides configure method hich has httpSecut=rity as input parameters
 ResourceServerConfigurerAdapter checks the authenticity and allows access to resources i.e. Rest API once authenticity is valid
 	
 @Override
-	public void configure(HttpSecurity http) throws Exception {
+	public void configure(HttpSecurity http) throws Exception 
 	
 	We have configure method where we restrict incoming request with specific headers and roles autherization
 	
