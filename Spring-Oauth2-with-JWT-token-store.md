@@ -1,4 +1,5 @@
 https://www.devglan.com/spring-security/spring-boot-oauth2-angular
+https://dzone.com/articles/secure-spring-rest-with-spring-security-and-oauth2
 
 Oauth2 has  4 roles :
 Resource Owner: User
